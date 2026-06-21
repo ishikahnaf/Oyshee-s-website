@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | OYSHEE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">OYSHEE</div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="music.html">Music</a>
+            <a href="videos.html">Videos</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT HERO -->
+
+    <section class="contact-hero">
+        <p class="new-release">Get In Touch</p>
+        <h1>CONTACT</h1>
+    </section>
+
+
+    <!-- CONTACT CONTENT -->
+
+    <section class="contact-section">
+
+        <div class="contact-grid">
+
+            <!--
+                NOTE: This is a static HTML form with no backend.
+                To actually receive messages, connect this form to a service like
+                Formspree (formspree.io) or Netlify Forms, then update the
+                action="" attribute below with the URL/endpoint they give you.
+            -->
+
+            <div class="contact-form">
+
+                <h2>Send a Message</h2>
+
+                <form action="#" method="POST">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+
+                    <p class="form-note">
+                        Note: this form isn't connected to an email service yet.
+                    </p>
+
+                </form>
+
+            </div>
+
+            <div class="contact-side">
+
+                <div class="booking-info">
+                    <h3>Booking & Press</h3>
+                    <p>
+                        For booking inquiries, collaborations, or press requests,
+                        please reach out directly:
+                    </p>
+                    <p>
+                        <strong>Booking:</strong> <a href="mailto:booking@oyshee.com">booking@oyshee.com</a><br>
+                        <strong>Press:</strong> <a href="mailto:press@oyshee.com">press@oyshee.com</a><br>
+                        <strong>Phone:</strong> <a href="tel:+8801000000000">+880 1000-000000</a>
+                    </p>
+                </div>
+
+                <div class="social-block">
+                    <h3>Follow Oyshee</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank" rel="noopener">Instagram</a>
+                        <a href="#" target="_blank" rel="noopener">Facebook</a>
+                        <a href="#" target="_blank" rel="noopener">YouTube</a>
+                        <a href="#" target="_blank" rel="noopener">Spotify</a>
+                        <a href="#" target="_blank" rel="noopener">TikTok</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 OYSHEE. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

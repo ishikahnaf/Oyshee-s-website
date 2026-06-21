@@ -1,0 +1,83 @@
+/* EVENTS PAGE */
+
+.events-hero{
+    padding:160px 12% 60px;
+    text-align:center;
+}
+
+.events-hero .new-release{
+    font-family:'Dancing Script', cursive;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.events-hero h1{
+    font-size:64px;
+    letter-spacing:6px;
+}
+
+.events-list-section{
+    padding:0 12% 100px;
+}
+
+.event-box{
+    max-width:800px;
+    margin:20px auto;
+    padding:30px;
+    background:#1e1e1e;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+
+    border-radius:10px;
+}
+
+.event-details p:first-child{
+    font-size:19px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.event-details p.venue{
+    font-size:15px;
+    color:#b8b8b8;
+}
+
+.event-box a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+
+    background:#8b0037;
+    padding:12px 28px;
+    border-radius:30px;
+
+    white-space:nowrap;
+    transition:0.3s;
+}
+
+.event-box a:hover{
+    background:#b0004a;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:700px){
+    .event-box{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .events-hero{
+        padding:140px 8% 40px;
+    }
+
+    .events-hero h1{
+        font-size:38px;
+        letter-spacing:3px;
+    }
+}
